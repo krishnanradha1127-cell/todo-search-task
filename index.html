@@ -1,0 +1,38 @@
+<html>
+    <head>
+        <title>TASK</title>
+        <style>
+            body{
+                color:blue;
+                background-color:lightblue;
+                font-size: 30px;
+            }
+        </style>
+    </head>
+    <body>
+        <center>
+            <h1>To do List</h1>
+        </center>
+        <form></form>
+        <label Task Name:></label>
+        <input type="text" 
+        id="TaskName"
+        placeholder="Enter your task here">
+        <button type="button" onclick="openFields()">Add</button>
+        <p>No of Tasks:2</p>
+        <h2>To do Task</h2>
+        <ul id="tasklist"></ul>
+        <button type="submit" id="btn" style="display:none">Submit</button>
+        </form>
+        <script>
+            function openFields(){
+                document.getElementById("tasklist").innerHTML=`
+                <li>Fill the form:<br><input type="text" placeholder="Type here" required>
+                    <input type="submit">Submit</li><br>
+                <li>Fill the feedback:<br><input type="text" placeholder="Type here" required>
+                    <input type="submit">Submit</li>`
+                document.getElementbyId('btn').style.display="block"
+            }
+        </script>
+    </body>
+</html>
